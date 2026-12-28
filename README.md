@@ -45,6 +45,15 @@ Die, and the whole trunk is gone. The debt isn't.
 | ![Runner](images/duel.jpg) | ![Salvaging a wreck](images/salvage.jpg) |
 | ![Drifter](images/drifter.jpg) | ![Proxy](images/proxy.jpg) |
 
+## How to play
+
+1. **Survive the wave.** Shoot, ram, keep moving. The tutorial shows you the basics on your first launch.
+2. **Saw up the wrecks.** Press **Q** to switch to the laser, then cut off metal, fuel and electronics.
+3. **Catch the airdrops.** Drive up to the crate, press **E** and pay with resources for one of three items. That's how you put a build together.
+4. **Beat the boss.** Look for the weak spot, or knock the armor off piece by piece.
+5. **Leave or push on.** After the boss the exit is free until the next wave, then you pay for it. Die, and everything in the trunk is gone.
+6. **Spend it at home.** Whatever you bring back goes into garage upgrades, new cars and orders in the terminal.
+
 ## Controls
 
 | Action | Keyboard & mouse | Xbox gamepad |
