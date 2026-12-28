@@ -1,80 +1,82 @@
+**English** · [Українська](README.uk.md)
+
 ![RUNNERS: Last Out](images/banner.jpg)
 
 # RUNNERS: Last Out
 
-**Автомобільний рогалик. Виїхав, постріляв, розпиляв, повернувся. Саме в такому порядку.**
+**Car-combat roguelite. Drive out, shoot things, saw them up, get home. In that order.**
 
-### [⬇ Завантажити гру для Windows](https://github.com/FkordJava/cargame-releases/releases/download/v0.9.30/RUNNERS-0.9.30-windows.zip)
+### [⬇ Download for Windows](https://github.com/FkordJava/cargame-releases/releases/download/v0.9.30/RUNNERS-0.9.30-windows.zip)
 
-Версія 0.9.30 · архів 1,2 ГБ · безкоштовно · [English](README.en.md)
+Version 0.9.30 · 1.2 GB zip · free
 
-## Як запустити
+## How to start
 
-1. Завантаж архів за посиланням вище й розпакуй у звичайну папку, наприклад `D:\Games\RUNNERS`. Не в Program Files: там гра не зможе оновлюватися.
-2. Запусти `RUNNERS.exe`.
-3. Якщо Windows покаже синє вікно, натисни «Докладніше», а потім «Усе одно запустити». Так буває з іграми без платного цифрового підпису.
+1. Download the zip above and unpack it into any normal folder, for example `D:\Games\RUNNERS`. Not into Program Files: the game can't update itself there.
+2. Run `RUNNERS.exe`.
+3. If Windows shows a blue window, click *More info*, then *Run anyway*. That happens to games without a paid code signature.
 
-Далі гра буде пропонувати оновлення, коли вийде нова версія. Збереження лежать окремо від папки гри, тож не зникнуть.
+After that the game offers new versions by itself. Your saves live outside the game folder, so they stay.
 
-## Про гру
+## About the game
 
-Буря мала вщухнути за тиждень. Минуло дванадцять років, а вона й досі вириває шматки землі та розвішує уламки по небу. Хто мав гроші або піддався корпораціям, той пішов униз, в ізольовані міста. Але нагорі все ще вирує життя, жорстоке життя.
+The storm was supposed to last a week. Twelve years on, it still tears up chunks of land and hangs the pieces in the sky. Those who had money, or gave in to the corporations, went down into sealed cities. But up top life is still going, and it's a cruel one.
 
-Вітаємо в підземному місті. У тебе є машина, кулемет і чималий борг.
+Welcome to the underground city. You have a car, a machine gun, and a sizeable debt.
 
-RUNNERS про одну погану звичку: *ще одна хвиля, і додому.* Відбивайся від тих, хто хоче забрати твій хабар, ріж їхні машини на деталі, а з деталей збирай білд. Хочеш добувати далі, то здолай боса, покажи, хто головний. Здолаєш, тоді вибирай: забрати здобич чи їхати далі.
+RUNNERS is about one bad habit: *just one more wave, then home.* Fight off everyone who wants your loot, cut their cars into parts, turn the parts into a build. Want to keep going? Beat the boss and show them who's in charge. Then choose: take the loot home, or push on.
 
-Загинеш, і весь багажник пропав. Але не борг.
+Die, and the whole trunk is gone. The debt isn't.
 
-![Рейд на Старому тракті](images/raid.jpg)
+![A raid on Old Trade Road](images/raid.jpg)
 
-## Що є в грі
+## What's in it
 
-- **Три машини.** Раннер це класика: кулемет, броня, середня мобільність. Дрифтер сильніший, доки тримає високі оберти в дрифті. Проксі зламує системи всіх довкола, а тоді тисне кнопку й дивиться на феєрверк з іскор та вогню.
-- **Ворог — це твій ресурс.** Наведи лазер на потрібну деталь і відріж. Метал, паливо, електроніка: що зрізав, те й твоє.
-- **64 предмети і 11 синергій.** Чи порозуміються вони між собою, то вже твій клопіт.
-- **Бляшанки з картками.** Привозиш із рейду, відкриваєш і назавжди додаєш у гру новий предмет.
-- **Шість босів.** У кожного є броня і слабке місце. Знайти його зазвичай боляче.
-- **Дві арени.** Старий тракт, який скави використовують як торговий шлях, і Науковий комплекс, де наука пішла далі без особливого контролю.
-- **Гараж і термінал.** Постійні поліпшення, нові машини, замовлення та люди, які щось від тебе хочуть.
+- **Three cars.** Runner is the classic: a machine gun, armour, average mobility. Drifter is stronger while it keeps the revs high in a drift. Proxy hacks every system around, then presses the button and enjoys the fireworks.
+- **Your enemy is your supply.** Aim the laser at the part you want and cut it off. Metal, fuel, electronics: whatever you cut off is yours.
+- **64 items and 11 synergies.** Whether they get along is your problem.
+- **Tins with cards.** Bring one back from a raid, open it, and add a new item to your game for good.
+- **Six bosses.** Each has armour and a weak spot. Finding it usually hurts.
+- **Two arenas.** Old Trade Road, a trade route run by the Scavs, and the Science Complex, where science went on without much supervision.
+- **A garage and a terminal.** Permanent upgrades, new cars, orders, and people who want something from you.
 
 | | |
 |---|---|
-| ![Раннер](images/duel.jpg) | ![Розбір остова](images/salvage.jpg) |
-| ![Дрифтер](images/drifter.jpg) | ![Проксі](images/proxy.jpg) |
+| ![Runner](images/duel.jpg) | ![Salvaging a wreck](images/salvage.jpg) |
+| ![Drifter](images/drifter.jpg) | ![Proxy](images/proxy.jpg) |
 
-## Керування
+## Controls
 
-| Дія | Клавіатура й миша | Геймпад Xbox |
+| Action | Keyboard & mouse | Xbox gamepad |
 |---|---|---|
-| Їхати й кермувати | W A S D | RT / LT, лівий стік |
-| Ручник | Пробіл | A |
-| Приціл і вогонь | миша, ліва кнопка | правий стік, RB |
-| Кулемет / лазер | Q | LB |
-| Перезарядка | R | X |
-| Здібність машини | Shift | B |
-| Взаємодія | E | Y |
-| Активні предмети | Z / X / C | хрестовина ← / ↑ / → |
-| Багажник | I | хрестовина ↓ |
+| Drive and steer | W A S D | RT / LT, left stick |
+| Handbrake | Space | A |
+| Aim and fire | Mouse, left button | Right stick, RB |
+| Machine gun / laser | Q | LB |
+| Reload | R | X |
+| Car ability | Shift | B |
+| Interact | E | Y |
+| Active items | Z / X / C | D-pad left / up / right |
+| Trunk | I | D-pad down |
 
-Усе можна змінити в налаштуваннях.
+Everything can be remapped in Settings.
 
-## Що потрібно
+## What you need
 
-- Windows 10 або 11, 64 біти
-- відеокарта з підтримкою Vulkan
-- близько 1,7 ГБ на диску, краще SSD
+- Windows 10 or 11, 64-bit
+- a graphics card with Vulkan support
+- about 1.7 GB of disk space, an SSD is better
 
-Точних мінімальних вимог ще немає. На слабшому ПК почни з якості «Низька».
+There are no exact minimum specs yet. On a weaker PC, start with Low quality.
 
-Інтерфейс перекладено 11 мовами, зокрема українською та англійською.
+The interface comes in 11 languages, including English and Ukrainian.
 
-## Це рання версія
+## This is an early version
 
-Баланс мінятиметься, баги траплятимуться, деякі з них за кермом. Знайшов баг? Натисни **F8** просто в грі або напиши в [Issues](https://github.com/FkordJava/cargame-releases/issues).
+Balance will change, bugs will turn up, and some of them drive. Found one? Press **F8** in the game or write in [Issues](https://github.com/FkordJava/cargame-releases/issues).
 
-Гра може надсилати анонімну статистику про рейди й вильоти, але лише за твоєю згодою: вона спитає сама. Без імен, акаунтів і файлів. Буду вдячний, якщо даси дозвіл: збирається тільки інформація про гру та твій комп'ютер (залізо, система).
+The game can send anonymous stats about raids and crashes, but only if you say yes: it asks first. No names, no accounts, no files. I'd be grateful if you said yes: it only collects information about the game and your PC (hardware and system).
 
 ---
 
-*Fkord Homework. Ліцензії сторонніх матеріалів лежать у файлі `LICENSES.txt` поруч із грою.*
+*Fkord Homework. Licences of third-party material are in `LICENSES.txt` next to the game.*
