@@ -6,9 +6,9 @@
 
 **Car-combat roguelite. Drive out, shoot things, saw them up, get home. In that order.**
 
-### [⬇ Download for Windows](https://github.com/FkordJava/cargame-releases/releases/download/v0.9.33/RUNNERS-0.9.33-windows.zip)
+### [⬇ Download for Windows](https://github.com/FkordJava/cargame-releases/releases/download/v0.9.34/RUNNERS-0.9.34-windows.zip)
 
-Version 0.9.33 · 1.2 GB zip · free
+Version 0.9.34 · 1.2 GB zip · free
 
 ## How to start
 
