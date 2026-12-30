@@ -6,9 +6,9 @@
 
 **Автомобільний рогалик. Виїхав, постріляв, розпиляв, повернувся. Саме в такому порядку.**
 
-### [⬇ Завантажити гру для Windows](https://github.com/FkordJava/cargame-releases/releases/download/v0.9.34/RUNNERS-0.9.34-windows.zip)
+### [⬇ Завантажити гру для Windows](https://github.com/FkordJava/cargame-releases/releases/download/v0.9.36/RUNNERS-0.9.36-windows.zip)
 
-Версія 0.9.34 · архів 1,2 ГБ · безкоштовно
+Версія 0.9.36 · архів 1,2 ГБ · безкоштовно
 
 ## Як запустити
 
